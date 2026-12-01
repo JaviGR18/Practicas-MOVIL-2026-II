@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">DatosApp</string>
+
+    <!-- Pantalla principal -->
+    <string name="main_titulo">Pantalla principal</string>
+    <string name="btn_capturar">Capturar datos</string>
+    <string name="sin_datos">Aún no hay datos capturados</string>
+    <string name="resultado_formato">Nombre: %1$s\nMatrícula: %2$s\nCorreo: %3$s</string>
+
+    <!-- Captura de datos -->
+    <string name="captura_titulo">Captura de datos</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_matricula">Matrícula</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="btn_aceptar">Aceptar</string>
+    <string name="error_campos">El nombre, la matrícula y el correo no deben estar en blanco</string>
+    <string name="error_correo">Escribe un correo válido</string>
+</resources>

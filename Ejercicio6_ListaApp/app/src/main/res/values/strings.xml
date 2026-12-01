@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ListaApp</string>
+
+    <string name="titulo_lista">Lista de alumnos</string>
+    <string name="agregar_alumno">Agregar alumno</string>
+    <string name="foto_alumno">Foto del alumno</string>
+    <string name="alumno_nuevo_formato">Alumno nuevo %1$d</string>
+    <string name="id_formato">ID: %1$d</string>
+    <string name="matricula_formato">Matrícula: %1$s</string>
+    <string name="seleccionaste_formato">Seleccionaste a %1$s</string>
+</resources>

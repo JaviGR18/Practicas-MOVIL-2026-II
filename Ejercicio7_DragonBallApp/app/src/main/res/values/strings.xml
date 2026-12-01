@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Dragon Ball</string>
+
+    <!-- Pantalla principal -->
+    <string name="titulo_personajes">Personajes de Dragon Ball</string>
+    <string name="cargando_personajes">Cargando personajes...</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="error_servidor_formato">Error del servidor: %1$d</string>
+    <string name="error_conexion_formato">No se pudo conectar.\nRevisa tu internet e intenta de nuevo.\n\n%1$s</string>
+
+    <!-- Fila de personaje -->
+    <string name="imagen_personaje">Imagen del personaje</string>
+    <string name="sin_dato">-</string>
+    <string name="raza_formato">Raza: %1$s</string>
+    <string name="ki_formato">Ki: %1$s</string>
+    <string name="afiliacion_formato">Afiliación: %1$s</string>
+</resources>

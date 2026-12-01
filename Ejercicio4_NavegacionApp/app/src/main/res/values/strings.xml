@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">NavegacionApp</string>
+
+    <!-- Opciones de la barra de navegación -->
+    <string name="menu_home">Home</string>
+    <string name="menu_notificaciones">Notificaciones</string>
+    <string name="menu_configuracion">Configuración</string>
+
+    <!-- Contenido de los fragmentos -->
+    <string name="home_titulo">Home</string>
+    <string name="home_texto">Este es el fragmento de Home</string>
+    <string name="notificaciones_titulo">Notificaciones</string>
+    <string name="notificaciones_texto">Este es el fragmento de Notificaciones</string>
+    <string name="configuracion_titulo">Configuración</string>
+    <string name="configuracion_texto">Este es el fragmento de Configuración</string>
+</resources>

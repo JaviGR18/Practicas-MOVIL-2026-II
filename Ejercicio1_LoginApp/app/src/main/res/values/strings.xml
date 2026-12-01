@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">LoginApp</string>
+
+    <!-- Login -->
+    <string name="login_titulo">Iniciar sesión</string>
+    <string name="hint_usuario">Usuario</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="error_usuario_vacio">Se requiere ingresar el usuario</string>
+    <string name="error_password_vacio">Se requiere ingresar la contraseña</string>
+    <string name="error_credenciales">Usuario o contraseña incorrectos</string>
+
+    <!-- Pantalla principal -->
+    <string name="mensaje_bienvenida">Haz ingresado a la aplicación</string>
+    <string name="usuario_formato">Usuario: %1$s</string>
+    <string name="btn_regresar">Regresar</string>
+</resources>

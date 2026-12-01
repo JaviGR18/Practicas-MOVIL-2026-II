@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ViewModelApp</string>
+
+    <string name="titulo">Alumnos</string>
+    <string name="id_formato">ID: %1$d</string>
+    <string name="nombre_formato">Nombre: %1$s</string>
+    <string name="matricula_formato">Matrícula: %1$s</string>
+    <string name="correo_formato">Correo: %1$s</string>
+    <string name="btn_previo">Previo</string>
+    <string name="btn_siguiente">Siguiente</string>
+    <string name="nota_rotacion">Gira la pantalla: el alumno mostrado se conserva gracias al ViewModel</string>
+</resources>

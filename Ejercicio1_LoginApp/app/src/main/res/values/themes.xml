@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.LoginApp" parent="Theme.MaterialComponents.Light.DarkActionBar" />
+</resources>

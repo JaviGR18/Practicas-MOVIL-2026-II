@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ListaApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/azul_principal</item>
+        <item name="colorPrimaryVariant">@color/azul_oscuro</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+</resources>

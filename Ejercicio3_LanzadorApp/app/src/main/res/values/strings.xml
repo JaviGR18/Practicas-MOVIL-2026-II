@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">LanzadorApp</string>
+
+    <!-- Pantalla principal -->
+    <string name="titulo">Lanzador de aplicaciones</string>
+    <string name="btn_navegador">Abrir navegador</string>
+    <string name="btn_correo">Enviar correo electrónico</string>
+    <string name="btn_telefono">Marcar teléfono</string>
+    <string name="btn_mapa">Abrir mapa</string>
+    <string name="btn_whatsapp_web">Abrir WhatsApp Web</string>
+    <string name="btn_whatsapp">Enviar a WhatsApp</string>
+    <string name="btn_enviar">Enviar texto (elegir aplicación)</string>
+    <string name="btn_sharesheet">Compartir (Sharesheet)</string>
+
+    <!-- Contenido de los Intents -->
+    <string name="correo_asunto">Asunto de prueba</string>
+    <string name="correo_texto">Hola, este correo fue enviado desde mi app de Android.</string>
+    <string name="texto_compartir">Este es el texto que se enviará a la aplicación.</string>
+
+    <!-- Errores -->
+    <string name="error_sin_app">No hay una aplicación disponible para esta acción</string>
+    <string name="error_whatsapp">La aplicación WhatsApp no está instalada</string>
+</resources>
