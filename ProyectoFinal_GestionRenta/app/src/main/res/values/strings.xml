@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Gestión Renta</string>
+    <!-- Pon aquí tu API key de Google Maps (Maps SDK for Android) -->
+    <string name="google_maps_key" translatable="false">PON_AQUI_TU_API_KEY</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="12dp">
+        <EditText android:id="@+id/etNumero" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Número de departamento" android:inputType="text" />
+        <EditText android:id="@+id/etRenta" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Renta mensual" android:inputType="numberDecimal" />
+        <EditText android:id="@+id/etDiaPago" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Día de pago (1 a 31)" android:inputType="number" />
+</LinearLayout>
+</ScrollView>

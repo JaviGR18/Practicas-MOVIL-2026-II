@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Casa" />
+        <Spinner android:id="@+id/spCasa" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Departamento" />
+        <Spinner android:id="@+id/spDepto" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Concepto" />
+        <Spinner android:id="@+id/spTipo" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/tvReciboLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Recibo de luz pendiente" />
+        <Spinner android:id="@+id/spRecibo" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <EditText android:id="@+id/etMonto" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Monto" android:inputType="numberDecimal" />
+        <EditText android:id="@+id/etPeriodo" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Periodo (aaaa-mm)" android:inputType="text" />
+        <TextView android:id="@+id/tvFotoLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Foto" />
+        <LinearLayout android:id="@+id/llFoto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnFoto" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Tomar foto" />
+                <Button android:id="@+id/btnGaleria" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp" android:text="Galería" />
+            </LinearLayout>
+            <ImageView android:id="@+id/ivPreview" android:layout_width="match_parent" android:layout_height="160dp" android:layout_marginTop="8dp" android:contentDescription="Vista previa" android:scaleType="centerCrop" android:visibility="gone" />
+        </LinearLayout>
+</LinearLayout>
+</ScrollView>

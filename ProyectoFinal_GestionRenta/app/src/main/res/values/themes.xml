@@ -1,0 +1,26 @@
+<resources>
+    <style name="Theme.GestionRenta" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/verde_primario</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/verde_claro</item>
+        <item name="colorOnPrimaryContainer">@color/verde_oscuro</item>
+        <item name="colorSecondary">@color/verde_medio</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="colorSecondaryContainer">@color/verde_claro</item>
+        <item name="colorOnSecondaryContainer">@color/verde_oscuro</item>
+        <item name="colorTertiary">@color/verde_primario</item>
+        <item name="colorOnTertiary">@android:color/white</item>
+        <item name="colorTertiaryContainer">@color/verde_claro</item>
+        <item name="colorOnTertiaryContainer">@color/verde_oscuro</item>
+        <item name="colorSurface">@color/fondo</item>
+        <item name="colorSurfaceVariant">#DDE5DA</item>
+        <item name="colorOnSurfaceVariant">#414941</item>
+        <item name="colorOutline">#717971</item>
+        <item name="colorSurfaceContainerLow">#F2F6EE</item>
+        <item name="colorSurfaceContainer">#ECF1E8</item>
+        <item name="colorSurfaceContainerHigh">#E6EBE2</item>
+        <item name="colorSurfaceContainerHighest">#E0E5DC</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/verde_oscuro</item>
+    </style>
+</resources>
